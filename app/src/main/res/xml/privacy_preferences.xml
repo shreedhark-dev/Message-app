@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="Who can see my personal info">
+
+        <ListPreference
+            app:key="privacy_last_seen"
+            app:title="Last seen &amp; online"
+            app:summary="Everyone"
+            app:dialogTitle="Who can see my last seen"
+            app:entries="@array/privacy_options_entries"
+            app:entryValues="@array/privacy_options_values"
+            app:defaultValue="everyone" />
+
+        <ListPreference
+            app:key="privacy_profile_photo"
+            app:title="Profile photo"
+            app:summary="Everyone"
+            app:dialogTitle="Who can see my profile photo"
+            app:entries="@array/privacy_options_entries"
+            app:entryValues="@array/privacy_options_values"
+            app:defaultValue="everyone" />
+
+        <SwitchPreferenceCompat
+            app:key="privacy_read_receipts"
+            app:title="Read receipts"
+            app:summaryOn="You will send and receive read receipts"
+            app:summaryOff="You won't send or receive read receipts"
+            app:defaultValue="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Security">
+
+        <Preference
+            app:key="privacy_blocked_contacts"
+            app:title="Blocked contacts"
+            app:summary="None" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

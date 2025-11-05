@@ -1,0 +1,48 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- This is a custom layout for the profile header -->
+    <Preference
+        app:key="profile_header"
+        app:layout="@layout/preference_profile_header" />
+
+    <PreferenceCategory app:title="Settings">
+
+        <Preference
+            app:key="account"
+            app:title="Account"
+            app:summary="Manage account settings, phone number"
+            app:icon="@drawable/ic_account" />
+
+        <Preference
+            app:key="appearance"
+            app:title="Appearance"
+            app:summary="Theme, wallpaper, language"
+            app:icon="@drawable/ic_appearance" />
+
+        <Preference
+            app:key="chats"
+            app:title="Chats"
+            app:summary="Chat settings, backups"
+            app:icon="@drawable/ic_chats" />
+
+        <Preference
+            app:key="notifications"
+            app:title="Notifications"
+            app:summary="Message, group, and call sounds"
+            app:icon="@drawable/ic_notifications" />
+
+        <Preference
+            app:key="privacy"
+            app:title="Privacy"
+            app:summary="Blocked contacts, read receipts"
+            app:icon="@drawable/ic_privacy" />
+
+        <Preference
+            app:key="storage"
+            app:title="Data and Storage"
+            app:summary="Network usage, media auto-download"
+            app:icon="@drawable/ic_storage" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

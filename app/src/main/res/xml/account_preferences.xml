@@ -1,0 +1,54 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Signal has a category for the PIN itself -->
+    <PreferenceCategory app:title="Zylent PIN">
+
+        <Preference
+            app:key="change_pin"
+            app:title="Change your PIN" />
+
+        <!-- ✅ NEW: Added PIN Reminders switch -->
+        <SwitchPreferenceCompat
+            app:key="pin_reminders"
+            app:title="PIN reminders"
+            app:summary="You'll be asked less frequently over time"
+            app:defaultValue="true"/>
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Security">
+
+        <!-- This is now just called "Registration Lock" like in Signal -->
+        <SwitchPreferenceCompat
+            app:key="registration_lock"
+            app:title="Registration Lock"
+            app:summary="Require your Zylent PIN to register your phone number again." />
+
+        <!-- ✅ NEW: Added Advanced PIN Settings link -->
+        <Preference
+            app:key="advanced_pin_settings"
+            app:title="Advanced PIN settings"/>
+
+    </PreferenceCategory>
+
+
+    <PreferenceCategory app:title="Account">
+
+        <Preference
+            app:key="change_number"
+            app:title="Change phone number" />
+
+        <!-- ✅ NEW: Added Transfer Account link -->
+        <Preference
+            app:key="transfer_account"
+            app:title="Transfer account"
+            app:summary="Transfer account to a new Android device"/>
+
+        <Preference
+            app:key="delete_account"
+            app:title="Delete account"
+            app:summary="This action is permanent" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

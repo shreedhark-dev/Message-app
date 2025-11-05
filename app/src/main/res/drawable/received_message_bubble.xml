@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- This uses a neutral background color from your theme. -->
+    <solid android:color="?attr/colorSurfaceContainer" />
+
+    <!-- The corners are different to distinguish it from a sent message. -->
+    <corners
+        android:bottomLeftRadius="8dp"
+        android:bottomRightRadius="24dp"
+        android:topLeftRadius="24dp"
+        android:topRightRadius="24dp" />
+</shape>

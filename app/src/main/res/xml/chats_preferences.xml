@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">    <PreferenceCategory app:title="Messages">
+
+    <SwitchPreferenceCompat
+        app:key="generate_link_previews"
+        app:title="Generate link previews"
+        app:summary="Retrieve link previews directly from websites"
+        app:defaultValue="true" />
+
+    <SwitchPreferenceCompat
+        app:key="use_address_book_photos"
+        app:title="Use address book photos"
+        app:summary="Display contact photos from your device's address book"
+        app:defaultValue="false"/>
+
+</PreferenceCategory>
+
+    <PreferenceCategory app:title="Keyboard">
+
+        <SwitchPreferenceCompat
+            app:key="send_with_enter"
+            app:title="Send with enter"
+            app:summary="The enter key will send your message"
+            app:defaultValue="false"/>
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

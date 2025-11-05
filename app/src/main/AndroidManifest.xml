@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- phone permission not important -->
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+
+
+    <application
+        android:name=".ZylentApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Zylent">
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".PermissionsActivity"
+            android:exported="false" />
+
+        <activity android:name=".PhoneAuthActivity"
+            android:exported="false" />
+
+        <activity android:name=".SetupProfileActivity"
+            android:exported="false"/>
+
+        <activity android:name=".MainActivity"
+            android:exported="true"/>
+
+        <activity android:name=".ConversationActivity"
+            android:exported="false"/>
+        <activity android:name=".SettingsActivity"
+            android:exported="false"/>
+
+        <activity android:name=".ProfileActivity"
+            android:exported="false"/>
+
+        <activity android:name=".AccountActivity"
+            android:exported="false"/>
+
+        <activity android:name=".AppearanceActivity"
+            android:exported="false"/>
+
+        <activity android:name=".ChatsActivity"
+            android:exported="false"/>
+
+        <activity android:name=".NotificationsActivity"
+            android:exported="false"/>
+
+        <activity android:name=".DataStorageActivity"
+            android:exported="false"/>
+
+        <activity android:name=".PrivacyActivity"
+            android:exported="false"
+            android:parentActivityName=".SettingsActivity"/>
+
+        <activity android:name=".RegistrationLockActivity"
+            android:exported="false"
+            android:parentActivityName=".AccountActivity"/>
+
+        <activity android:name=".ChangeNumberActivity"
+            android:exported="false"
+            android:parentActivityName=".AccountActivity"/>
+
+        <activity android:name=".DeleteAccountActivity"
+            android:exported="false"
+            android:parentActivityName=".AccountActivity"/>
+
+        <activity android:name=".TransferAccountActivity"
+            android:exported="false"
+            android:parentActivityName=".AccountActivity"/>
+
+        <activity
+            android:name=".CustomScannerActivity"
+            android:screenOrientation="portrait"
+            android:stateNotNeeded="true"
+            android:theme="@style/Theme.AppCompat.NoActionBar"
+            tools:replace="android:screenOrientation"/>
+
+    </application>
+
+</manifest>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="Media auto-download">
+
+        <ListPreference
+            app:key="auto_download_mobile"
+            app:title="When using mobile data"
+            app:summary="%s"
+            app:dialogTitle="Auto-download media on mobile"
+            app:entries="@array/media_download_entries"
+            app:entryValues="@array/media_download_values"
+            app:defaultValue="none" />
+
+        <ListPreference
+            app:key="auto_download_wifi"
+            app:title="When connected on Wi-Fi"
+            app:summary="%s"
+            app:dialogTitle="Auto-download media on Wi-Fi"
+            app:entries="@array/media_download_entries"
+            app:entryValues="@array/media_download_values"
+            app:defaultValue="photos" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Storage management">
+
+        <Preference
+            app:key="manage_storage"
+            app:title="Manage storage"
+            app:summary="View and clear cached media"/>
+
+        <Preference
+            app:key="clear_cache"
+            app:title="Clear cache"
+            app:summary="Clear all cached files from this device"/>
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

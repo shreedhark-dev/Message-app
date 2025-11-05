@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        app:title="Messages">
+
+        <SwitchPreferenceCompat
+            app:key="notifications_switch"
+            app:title="Private chat notifications"
+            app:defaultValue="true"/>
+
+        <!--
+           This was the line causing the crash.
+           It has now been changed to a standard <Preference>.
+        -->
+        <Preference
+            app:key="notification_sound_pref"
+            app:title="Notification sound"
+            app:summary="Default"
+            app:dependency="notifications_switch"/>
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="Other">
+
+        <!-- This preference opens the native Android settings for your app -->
+        <Preference
+            app:key="android_notification_settings"
+            app:title="Android notification settings"
+            app:summary="Open system settings for more advanced controls"/>
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
